@@ -8,7 +8,7 @@
 ## 🛠️ Tech Stack  
 - **Languages:** Python (Pandas, NumPy, SQLAlchemy), SQL  
 - **Databases:** PostgreSQL, MySQL  
-- **BI & Visualization:** Tableau, Apache Superset, Jupyter Notebook  
+- **BI & Visualization:** Tableau, Apache Superset, Jupyter Notebook, Power BI, DHIS2
 - **Other Tools:** Git, GitHub, Data Wrangling, ETL Pipelines  
 
 ---
@@ -31,7 +31,8 @@
 
 ## 📈 GitHub Stats  
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=peacelovingng&show_icons=true&theme=dark)  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=peacelovingng&show_icons=true&count_private=true&include_all_commits=true&theme=dark)  
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=peacelovingng&layout=compact&theme=dark)  
 
 ---
